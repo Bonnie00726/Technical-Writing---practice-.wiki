@@ -11,5 +11,8 @@ Characters and their meanings
 | - | subtraction |
 
 ![This is Bunia](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/139951243_443039856887741_3598434905390111925_n.jpg)
+### useful links 
+[https://languagestudymaterials.tumblr.com/](mailto: My personal website)
+[https://languagestudymaterials.tumblr.com/](lala)
 
 
