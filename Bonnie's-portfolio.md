@@ -5,5 +5,10 @@ A brief user guide to Samsung Note 9 calculator
 
 Characters and their meanings 
 
-|+|
+| symbol | meaning |
+| --- | --- |
+| + | addition |
+| - | subtraction |
+
+
 
