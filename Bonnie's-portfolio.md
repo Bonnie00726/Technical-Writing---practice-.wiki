@@ -16,6 +16,4 @@ Characters and their meanings
 
 ![This is Bunia](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/139951243_443039856887741_3598434905390111925_n.jpg)
 ### useful links 
-[https://languagestudymaterials.tumblr.com/](Website)
-### youtube
-[https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/This-is-My-First-Page-Here](link)
+[My personal website](https://languagestudymaterials.tumblr.com/)
