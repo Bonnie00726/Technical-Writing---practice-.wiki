@@ -18,4 +18,4 @@ Characters and their meanings
 ### useful links 
 [My personal website](https://languagestudymaterials.tumblr.com/)
 ### youtube 
-
+[![Youtube video ](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/oriental%20pearl.png)](https://www.youtube.com/watch?v=Rdqu3sAceZc)
