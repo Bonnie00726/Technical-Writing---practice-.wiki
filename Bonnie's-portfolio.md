@@ -19,3 +19,5 @@ Characters and their meanings
 [My personal website](https://languagestudymaterials.tumblr.com/)
 ### youtube 
 [![Youtube video ](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/oriental%20pearl.png)](https://www.youtube.com/watch?v=Rdqu3sAceZc)
+### youtube 2
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Rdqu3sAceZc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
