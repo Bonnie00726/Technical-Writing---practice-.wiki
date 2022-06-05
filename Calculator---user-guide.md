@@ -11,5 +11,5 @@ The calculator is used used to perform calculations, ranging from basic arithmet
 1. Clear (C) 
 1. Plus/Minus (+/-) 
 1. Comma (,) 
-### Picture for a reference 
-
+### Reference picture 
+![Calculator - reference picture](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/286091870_271615485151146_3553496487126624149_n.jpg)
