@@ -1,6 +1,6 @@
 # Overwiew 
 The calculator is used used to perform calculations, ranging from basic arithmetic to complex mathematics.
-# Feautures 
+# Features 
 ## Vertical screen layout - symbols 
 1. Addition (+)
 1. Equals sign (=)
@@ -12,5 +12,4 @@ The calculator is used used to perform calculations, ranging from basic arithmet
 1. Plus/Minus (+/-) 
 1. Comma (,) 
 ### Picture for a reference 
-
 
