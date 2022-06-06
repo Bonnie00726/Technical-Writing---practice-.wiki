@@ -30,7 +30,7 @@ Here you will find features offered by the Samsung Note 9 calculator app in its 
 1. Logarithm (log)
 1. Multiplicative Inverse (1/x)
 ### Fourth row 
-
+### Fifth row 
 
 
 ### Reference picture  
