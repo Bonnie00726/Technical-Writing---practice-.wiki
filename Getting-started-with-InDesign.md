@@ -3,7 +3,7 @@ In this section, you will learn:
 1. [What Adobe InDesign is](#What-is-Adobe-InDesign?)
 1. [How to create a new document](#How-to-create-a-new-document)
 1. [Toolbox overview](#Toolbox-overview)
-1. How to compose a written document 
+1. [How to compose a written document](#How-to-compose-a-written-document)
 
 ## What is Adobe InDesign? 
 Adobe InDesign is the industry-leading layout and page design software for print and digital media. It allows you to: 
