@@ -21,11 +21,9 @@ Adobe InDesign is the industry-leading layout and page design software for print
 ### Group 1 - Selection tools 
 |Symbol|Function|
 |---|---|
-|![Selection 1](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/selection2.PNG)|Selection (V, Escape)|
+|![selection2](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/Selection.PNG)|Selection (V, Escape)|
+|![Selection 1](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/selection2.PNG)|Direct Selection (A)|
+|![page](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/page.PNG)| Page (Shift + P) |
+|![Gap](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/gap.PNG) | Gap (U) |
+|![Content collector](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/co%C5%9B.PNG) | Content Collector (B) |
 
-
-1. 
-1. Direct Selection (A)
-1. Page (Shift + P)
-1. Gap (U)
-1. Content Collector (B)
