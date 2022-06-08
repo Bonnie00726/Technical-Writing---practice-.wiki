@@ -4,6 +4,7 @@ In this section, you will learn:
 1. [How to create a new document](#How-to-create-a-new-document)
 1. [Toolbox overview](#Toolbox-overview)
 1. [How to compose a written document](#How-to-compose-a-written-document)
+1. [How to adjust a text frame](#How-to-adjust-a-text-frame)
 
 ## What is Adobe InDesign? 
 Adobe InDesign is the industry-leading layout and page design software for print and digital media. It allows you to: 
@@ -49,3 +50,4 @@ _This section covers the tools necessary to compose a written document._
 
 ![type](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/typing.png)
 
+## How to adjust a text frame 
