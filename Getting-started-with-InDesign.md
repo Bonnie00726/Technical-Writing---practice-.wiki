@@ -20,7 +20,10 @@ Adobe InDesign is the industry-leading layout and page design software for print
 
 1. Click "OK" to get started 
 ## Toolbox overview
-![toolbox](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/bar.PNG)
+_This section covers the tools necessary to compose a written document._
+
+![toolbar](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/toolbar.PNG)
+
 ### Group 1 - Selection tools 
 |Symbol|Function|
 |---|---|
@@ -40,22 +43,3 @@ Adobe InDesign is the industry-leading layout and page design software for print
 |![wstaw](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/wstaw.PNG)| Rectangle Frame (F) |
 |![wstaw2](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/wstaw2.PNG)| Rectangle (M) |
 
-### Group 3 - Transformation tools 
-|Symbol|Function|
-|---|---|
-|![Text](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/Text.PNG)|Type (T)|
-|![line](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/line.PNG)|Line (\)|
-|![Pen](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/pi%C3%B3ro.PNG)| Pen (P) |
-|![ołówek](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/o%C5%82%C3%B3wek.PNG)| Pencil (N) |
-|![wstaw](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/wstaw.PNG)| Rectangle Frame (F) |
-|![wstaw2](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/wstaw2.PNG)| Rectangle (M) |
-
-### Group 4 - Modification and transformation tools 
-|Symbol|Function|
-|---|---|
-|![Text](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/Text.PNG)|Type (T)|
-|![line](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/line.PNG)|Line (\)|
-|![Pen](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/pi%C3%B3ro.PNG)| Pen (P) |
-|![ołówek](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/o%C5%82%C3%B3wek.PNG)| Pencil (N) |
-|![wstaw](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/wstaw.PNG)| Rectangle Frame (F) |
-|![wstaw2](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/wstaw2.PNG)| Rectangle (M) |
