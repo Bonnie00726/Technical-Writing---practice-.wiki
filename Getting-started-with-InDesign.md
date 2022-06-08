@@ -19,10 +19,12 @@ Adobe InDesign is the industry-leading layout and page design software for print
 1. Click "OK" to get started 
 ## Basic editing tools 
 ### Group 1 - Selection tools 
-![selection tools](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/editing1.png)
+|Symbol|Function|
+|---|---|
+|![Selection 1](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/selection2.PNG)|Selection (V, Escape)|
 
-(From left to right) 
-1. Selection (V, Escape)
+
+1. 
 1. Direct Selection (A)
 1. Page (Shift + P)
 1. Gap (U)
