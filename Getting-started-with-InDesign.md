@@ -8,8 +8,8 @@ Adobe InDesign is the industry-leading layout and page design software for print
 1. create beautiful graphic designs with typography;
 1. create and publish books, digital magazines, eBooks, posters, interactive PDFs, and more.
 ## How to create a new document
-Open Adobe InDesign 
-You will see a pop-up window 
-[picture] 
-Click "Nowy dokument" 
+1. Open Adobe InDesign 
+1. In the pop-up window click "Nowy dokument"
 
+![InDesign pop-up window 1](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/indesign1.png)
+1. This will open a new pop-up window that allows you to choose your new document's specifications 
