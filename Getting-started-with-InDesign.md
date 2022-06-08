@@ -17,7 +17,8 @@ Adobe InDesign is the industry-leading layout and page design software for print
 ![InDesign pop-up window 2](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/indesign2.png)
 
 1. Click "OK" to get started 
-## Toolbox overwiev
+## Toolbox overview
+![toolbox](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/bar.PNG)
 ### Group 1 - Selection tools 
 |Symbol|Function|
 |---|---|
