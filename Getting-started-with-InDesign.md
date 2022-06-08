@@ -43,3 +43,9 @@ _This section covers the tools necessary to compose a written document._
 |![wstaw](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/wstaw.PNG)| Rectangle Frame (F) |
 |![wstaw2](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/wstaw2.PNG)| Rectangle (M) |
 
+## How to compose a written document 
+1. Choose the "Type" tool 
+1. Create a text frame by clicking the right mouse button and drawing a square on the page
+
+![type](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/typing.png)
+
