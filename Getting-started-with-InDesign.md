@@ -12,4 +12,4 @@ Adobe InDesign is the industry-leading layout and page design software for print
 1. In the pop-up window click "Nowy dokument"
 
 ![InDesign pop-up window 1](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/indesign1.png)
-1. This will open a new pop-up window that allows you to choose your new document's specifications 
+1. This opens a new pop-up window that allows you to choose new document specifications 
