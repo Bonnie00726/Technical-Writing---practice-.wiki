@@ -16,7 +16,7 @@ Characters and their meanings
 
 |symbol|meaning|
 |---|---|
-|
+|![symbol1](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/edit1.png)| Selection (V,Escape)|
 
 ![This is Bunia](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/139951243_443039856887741_3598434905390111925_n.jpg)
 ### useful links 
