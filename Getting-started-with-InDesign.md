@@ -3,7 +3,7 @@ In this section, you will learn:
 1. [What Adobe InDesign is](#What-is-Adobe-InDesign?)
 1. [How to create a new document](#How-to-create-a-new-document)
 1. [Toolbox overview](#Toolbox-overview)
-1. [How to compose a written document](#How-to-compose-a-written-document)
+1. [How to insert text](#How-to-insert-text)
 1. [How to adjust a text frame](#How-to-adjust-a-text-frame)
 
 ## What is Adobe InDesign? 
@@ -44,7 +44,7 @@ _This section covers the tools necessary to compose a written document._
 |![wstaw](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/wstaw.PNG)| Rectangle Frame (F) |
 |![wstaw2](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/wstaw2.PNG)| Rectangle (M) |
 
-## How to compose a written document 
+## How to insert text
 1. Choose the "Type" tool 
 1. Create a text frame by clicking the right mouse button and drawing a square on the page
 
