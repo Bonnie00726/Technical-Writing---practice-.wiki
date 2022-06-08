@@ -2,7 +2,7 @@
 In this section, you will learn:
 1. What is Adobe InDesign 
 1. How to create a new document 
-1. Basic editing tools  
+1. Toolbox overview  
 ## What is Adobe InDesign? 
 Adobe InDesign is the industry-leading layout and page design software for print and digital media. It allows you to: 
 1. create beautiful graphic designs with typography;
@@ -17,7 +17,7 @@ Adobe InDesign is the industry-leading layout and page design software for print
 ![InDesign pop-up window 2](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/indesign2.png)
 
 1. Click "OK" to get started 
-## Basic editing tools 
+## Toolbox overwiev
 ### Group 1 - Selection tools 
 |Symbol|Function|
 |---|---|
@@ -27,3 +27,12 @@ Adobe InDesign is the industry-leading layout and page design software for print
 |![Gap](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/gap.PNG) | Gap (U) |
 |![Content collector](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/co%C5%9B.PNG) | Content Collector (B) |
 
+### Group 2 - Drawing and Type tools 
+|Symbol|Function|
+|---|---|
+|![Text](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/Text.PNG)|Type (T)|
+|![line](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/line.PNG)|Line (\)|
+|![Pen](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/pi%C3%B3ro.PNG)| Pen (P) |
+|![ołówek](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/o%C5%82%C3%B3wek.PNG)| Pencil (N) |
+|![wstaw](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/wstaw.PNG)| Rectangle Frame (F) |
+|![wstaw2](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/wstaw2.PNG)| Rectangle (M) |
