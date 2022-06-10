@@ -57,5 +57,6 @@ _This section covers the tools necessary to compose a written document._
 ## How to adjust a text frame 
 1. Select the "Selection" tool
 1. Click on the text frame. 
-1. You will see small white squares on the corners of the text frame. 
+1. Click and drag down one of the small white squares
+
 ![adjusting](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/adjusting.png)
