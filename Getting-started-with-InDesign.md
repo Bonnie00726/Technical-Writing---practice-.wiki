@@ -21,7 +21,7 @@ Adobe InDesign is the industry-leading layout and page design software for print
 
 1. Click "OK" to get started 
 ## Toolbox overview
-_This section covers the tools necessary to compose a written document._
+_This section covers the tools necessary to insert and adjust a text frame._
 
 ![toolbar](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/toolbar.PNG)
 
@@ -57,6 +57,6 @@ _This section covers the tools necessary to compose a written document._
 ## How to adjust a text frame 
 1. Select the "Selection" tool
 1. Click on the text frame. 
-1. Click and drag down any of the small white squares that appear in the corners and on the sides. 
+1. Click and drag down any of the small, white squares that appear in the corners and on the sides. 
 
 ![adjusting](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/adjusting.png)
