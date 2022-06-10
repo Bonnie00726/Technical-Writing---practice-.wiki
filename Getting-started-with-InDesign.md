@@ -38,7 +38,7 @@ _This section covers the tools necessary to compose a written document._
 |Symbol|Function|
 |---|---|
 |![Text](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/Text.PNG)|Type (T)|
-|![line](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/line.PNG)|Line (\)|
+|![line](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/line.PNG)|Line (/)|
 |![Pen](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/pi%C3%B3ro.PNG)| Pen (P) |
 |![ołówek](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/o%C5%82%C3%B3wek.PNG)| Pencil (N) |
 |![wstaw](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/wstaw.PNG)| Rectangle Frame (F) |
