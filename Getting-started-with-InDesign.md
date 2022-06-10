@@ -47,7 +47,7 @@ _This section covers the tools necessary to compose a written document._
 ## How to insert text
 1. Select the "Type" tool. 
 1. Create a text frame by clicking the left mouse button and drawing a square on the document page.
-1. Once you created the textbox, a blinking cursor will appear. 
+1. Once you created the text frame, a blinking cursor will appear. 
 1. You can start typing.  
 
 ![type](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/typing.png)
@@ -57,6 +57,6 @@ _This section covers the tools necessary to compose a written document._
 ## How to adjust a text frame 
 1. Select the "Selection" tool
 1. Click on the text frame. 
-1. Click and drag down one of the small white squares
+1. Click and drag down one of the small white squares that appear in the corners and on the sides. 
 
 ![adjusting](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/adjusting.png)
