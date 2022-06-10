@@ -59,4 +59,10 @@ _This section covers the tools necessary to insert and adjust a text frame._
 1. Click on the text frame. 
 1. Click and drag down any of the small, white squares that appear in the corners and on the sides. 
 
+
 ![adjusting](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/adjusting.png)
+
+If you wish to change the position of your text frame:
+1. keep the "Selection" tool active
+2. click on the text frame 
+3. drag it to the position you wish to  
