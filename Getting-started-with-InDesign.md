@@ -11,15 +11,15 @@ Adobe InDesign is the industry-leading layout and page design software for print
 1. create beautiful graphic designs with typography;
 1. create and publish books, digital magazines, eBooks, posters, interactive PDFs, and more.
 ## How to create a new document
-1. Open Adobe InDesign 
-1. In the pop-up window click "Dokument"
+1. Open Adobe InDesign. 
+1. In the pop-up window click "Dokument."
 
 ![InDesign pop-up window 1](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/indesign1.png)
-1. This opens a new pop-up window that allows you to choose your new document's specifications 
+1. This opens a new pop-up window that allows you to choose your new document's specifications. 
 
 ![InDesign pop-up window 2](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/indesign2.png)
 
-1. Click "OK" to get started 
+1. Click "OK" to get started. 
 ## Toolbox overview
 _This section covers the tools necessary to insert and adjust a text frame._
 
@@ -55,7 +55,7 @@ _This section covers the tools necessary to insert and adjust a text frame._
 ![typing 1](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/typing1.png)
 
 ## How to adjust a text frame 
-1. Select the "Selection" tool
+1. Select the "Selection" tool.
 1. Click on the text frame. 
 1. Click and drag down any of the small, white squares that appear in the corners and on the sides. 
 
