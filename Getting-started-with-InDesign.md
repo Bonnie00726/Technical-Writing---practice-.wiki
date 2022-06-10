@@ -45,9 +45,15 @@ _This section covers the tools necessary to compose a written document._
 |![wstaw2](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/wstaw2.PNG)| Rectangle (M) |
 
 ## How to insert text
-1. Choose the "Type" tool 
-1. Create a text frame by clicking the right mouse button and drawing a square on the page
+1. Select the "Type" tool 
+1. Create a text frame by clicking the left mouse button and drawing a square on the page
 
 ![type](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/typing.png)
+
+1. Once you created the textbox, a blinking cursor will appear. 
+
+![typing 1](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/typing1.png)
+
+1. You are ready to start typing.  
 
 ## How to adjust a text frame 
