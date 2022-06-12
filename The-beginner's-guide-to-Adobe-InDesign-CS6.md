@@ -4,9 +4,9 @@ In this section, you will learn:
 1. [How to create a new document](#How-to-create-a-new-document)
 1. [Toolbox overview](#Toolbox-overview)
 1. [How to insert text](#How-to-insert-text)
-1. [How to adjust a text frame](#How-to-adjust-a-text-frame)
+1. [How to resize a text frame](#How-to-resize-a-text-frame)
 1. How to insert a picture 
-1. How to adjust a picture in a frame 
+1. How to adjust a picture in the frame 
 
 ## What is Adobe InDesign? 
 Adobe InDesign is the industry-leading layout and page design software for print and digital media. It allows you to: 
@@ -55,7 +55,7 @@ Adobe InDesign is the industry-leading layout and page design software for print
 
 ![typing 1](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/typing1.png)
 
-## How to adjust a text frame 
+## How to resize a text frame 
 1. Select the "Selection" tool.
 1. Click on the text frame. 
 1. Click and drag any of the small, white squares that appear in the corners and on the sides. 
@@ -81,9 +81,14 @@ If you wish to change the position of your text frame:
 1. Select the picture. 
 1. The picture will be uploaded into the frame. 
 
-## How to adjust a picture in a frame
+## How to adjust a picture in the frame
 1. Select the "Selection" tool.
 1. Open a drop-down list by clicking the right mouse button on the frame. 
 1. Select "Dopasuj" > "Dopasuj zawartość do ramki."
 
 ![obrazek 3](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/obrazek%203.png)
+
+### Further adjustments - resizing 
+1. Keep the "Selection" tool active 
+1. Double click on the frame to activate 
+1. The picture 
