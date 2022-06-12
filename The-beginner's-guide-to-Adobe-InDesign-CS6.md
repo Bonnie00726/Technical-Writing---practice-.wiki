@@ -5,8 +5,8 @@ In this section, you will learn:
 1. [Toolbox overview](#Toolbox-overview)
 1. [How to insert text](#How-to-insert-text)
 1. [How to resize a text frame](#How-to-resize-a-text-frame)
-1. How to insert a picture 
-1. How to adjust a picture in the frame 
+1. [How to insert a picture](#How-to-insert-a-picture) 
+1. [How to adjust a picture in the frame](#How-to-adjust-a-picture-in-the-frame) 
 
 ## What is Adobe InDesign? 
 Adobe InDesign is the industry-leading layout and page design software for print and digital media. It allows you to: 
@@ -58,7 +58,7 @@ Adobe InDesign is the industry-leading layout and page design software for print
 ## How to resize a text frame 
 1. Select the "Selection" tool.
 1. Click on the text frame. 
-1. Click and drag any of the small, white squares that appear in the corners and on the sides. 
+1. Click and drag any of the small, white squares (handles) that appear in the corners and on the sides. 
 
 
 ![adjusting](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/adjusting.png)
