@@ -89,6 +89,8 @@ If you wish to change the position of your text frame:
 ![obrazek 3](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/obrazek%203.png)
 
 ### Further adjustments - resizing 
-1. Keep the "Selection" tool active 
-1. Double click on the frame to activate 
-1. The picture 
+1. Keep the "Selection" tool active. 
+1. Double click on the frame to activate the picture's frame.  
+1. Drag any of the white handles to resize the picture. 
+
+![obrazek 4](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/obrazek%204.png)
