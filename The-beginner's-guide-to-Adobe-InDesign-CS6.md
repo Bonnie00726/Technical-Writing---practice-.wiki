@@ -5,6 +5,7 @@ In this section, you will learn:
 1. [Toolbox overview (Group 1 & 2)](#Toolbox-overview)
 1. [How to insert text](#How-to-insert-text)
 1. [How to resize a text frame](#How-to-resize-a-text-frame)
+1. [Text frame options](#Text-frame-options)
 1. [How to insert a picture](#How-to-insert-a-picture) 
 1. [How to adjust a picture in the frame](#How-to-adjust-a-picture-in-the-frame) 
 
@@ -67,6 +68,17 @@ If you wish to change the position of your text frame:
 1. Keep the "Selection" tool active.
 2. Click on the text frame. 
 3. Drag it to the position of your choice. 
+
+##Text frame options
+1. Select the "Selection" tool. 
+2. Open a drop-down list by clicking the right mouse button on the frame. 
+
+![ramka tesktowa1](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/ramka%20tekstowa1.png)
+
+1. Select "Opcje ramki tekstowej." 
+1. In the section "Odstępny krawędziowe" you can set the space between the text and the text frame. 
+ 
+![odstępy krawędziowe](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/odst%C4%99pny%20kraw%C4%99dziowe.png)
 
 ## How to insert a picture 
 1. Select the "Rectangle frame" tool.  
