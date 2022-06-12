@@ -21,7 +21,6 @@ Adobe InDesign is the industry-leading layout and page design software for print
 
 1. Click "OK" to get started. 
 ## Toolbox overview
-_This section covers the tools necessary to insert and adjust a text frame._
 
 ![toolbar](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/toolbar.PNG)
 
