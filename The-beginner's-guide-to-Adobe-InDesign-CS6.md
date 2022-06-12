@@ -71,15 +71,16 @@ If you wish to change the position of your text frame:
 ## How to insert a picture 
 1. Select the "Rectangle frame" tool.  
 1. Create a frame by clicking the left mouse button and drawing a square on the document page.
-
+1. From the command ribbon choose "Plik" > "Umieść." 
+1. Select the picture. 
+1. The picture will be uploaded into the frame. 
 ![obrazek](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/obrazek.png)
 
-1. From the command ribbon choose "Plik" > "Umieść." 
+
 
 ![obrazek2](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/obrazek%202.png)
 
-1. Select the picture. 
-1. The picture will be uploaded into the frame. 
+
 
 ## How to adjust a picture in the frame
 1. Select the "Selection" tool.
