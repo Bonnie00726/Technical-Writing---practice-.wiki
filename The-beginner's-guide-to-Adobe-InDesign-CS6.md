@@ -2,7 +2,7 @@
 In this section, you will learn:
 1. [What Adobe InDesign is](#What-is-Adobe-InDesign?)
 1. [How to create a new document](#How-to-create-a-new-document)
-1. [Toolbox overview (Group 1 and 2)](#Toolbox-overview)
+1. [Toolbox overview (Group 1 & 2)](#Toolbox-overview)
 1. [How to insert text](#How-to-insert-text)
 1. [How to resize a text frame](#How-to-resize-a-text-frame)
 1. [How to insert a picture](#How-to-insert-a-picture) 
