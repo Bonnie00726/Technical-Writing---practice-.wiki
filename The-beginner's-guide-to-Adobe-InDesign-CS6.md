@@ -69,7 +69,7 @@ If you wish to change the position of your text frame:
 2. Click on the text frame. 
 3. Drag it to the position of your choice. 
 
-##Text frame options
+## Text frame options
 1. Select the "Selection" tool. 
 2. Open a drop-down list by clicking the right mouse button on the frame. 
 
