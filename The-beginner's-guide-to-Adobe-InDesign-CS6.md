@@ -1,10 +1,11 @@
-# Getting started with Adobe InDesign 
+# Getting started with Adobe InDesign CS6
 In this section, you will learn:
 1. [What Adobe InDesign is](#What-is-Adobe-InDesign?)
 1. [How to create a new document](#How-to-create-a-new-document)
 1. [Toolbox overview](#Toolbox-overview)
 1. [How to insert text](#How-to-insert-text)
 1. [How to adjust a text frame](#How-to-adjust-a-text-frame)
+1. How to insert a picture 
 
 ## What is Adobe InDesign? 
 Adobe InDesign is the industry-leading layout and page design software for print and digital media. It allows you to: 
@@ -65,3 +66,10 @@ If you wish to change the position of your text frame:
 1. Keep the "Selection" tool active.
 2. Click on the text frame. 
 3. Drag it to the position of your choice. 
+
+## How to insert a picture 
+1. Select the "Rectangle frame" tool  
+1. Create a frame by clicking the left mouse button and drawing a square on the document page.
+
+![obrazek](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/obrazek.png)
+
