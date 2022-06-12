@@ -76,7 +76,7 @@ If you wish to change the position of your text frame:
 ![ramka tesktowa1](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/ramka%20tekstowa1.png)
 
 1. Select "Opcje ramki tekstowej." 
-1. In the section "Odstępny krawędziowe" you can set the space between the text and the text frame. 
+1. In the section "Odstępy krawędziowe" you can set the space between the text and the text frame. 
  
 ![odstępy krawędziowe](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/odst%C4%99pny%20kraw%C4%99dziowe.png)
 
