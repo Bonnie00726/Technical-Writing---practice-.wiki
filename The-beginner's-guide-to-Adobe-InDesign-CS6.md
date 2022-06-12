@@ -6,6 +6,7 @@ In this section, you will learn:
 1. [How to insert text](#How-to-insert-text)
 1. [How to adjust a text frame](#How-to-adjust-a-text-frame)
 1. How to insert a picture 
+1. How to adjust a picture in a frame 
 
 ## What is Adobe InDesign? 
 Adobe InDesign is the industry-leading layout and page design software for print and digital media. It allows you to: 
@@ -73,3 +74,9 @@ If you wish to change the position of your text frame:
 
 ![obrazek](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/obrazek.png)
 
+1. From the command ribbon choose "Plik" > "Umieść" 
+
+![obrazek2](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/obrazek%202.png)
+
+1. Select to picture 
+1. The picture will be uploaded into the frame 
