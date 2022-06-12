@@ -1,4 +1,4 @@
-# The beginner's guide to Adobe InDesign 
+# Getting started with Adobe InDesign 
 In this section, you will learn:
 1. [What Adobe InDesign is](#What-is-Adobe-InDesign?)
 1. [How to create a new document](#How-to-create-a-new-document)
