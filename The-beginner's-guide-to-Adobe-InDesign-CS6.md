@@ -1,19 +1,19 @@
 # Getting started with Adobe InDesign CS6
-In this section, you will learn:
-1. [What Adobe InDesign is](#What-is-Adobe-InDesign?)
-1. [How to create a new document](#How-to-create-a-new-document)
+
+1. [Introduction to Adobe InDesign](#Introduction-to-Adobe-InDesign)
+1. [Creating a new document](#Creating-a-new-document)
 1. [Toolbox overview (Group 1 & 2)](#Toolbox-overview)
-1. [How to insert text](#How-to-insert-text)
-1. [How to resize a text frame](#How-to-resize-a-text-frame)
+1. [Inserting text](#Inserting-text)
+1. [Resizing a text frame](#Resizing-a-text-frame)
 1. [Text frame options](#Text-frame-options)
 1. [How to insert a picture](#How-to-insert-a-picture) 
 1. [How to adjust a picture in the frame](#How-to-adjust-a-picture-in-the-frame) 
 
-## What is Adobe InDesign? 
+## Introduction to Adobe InDesign 
 Adobe InDesign is the industry-leading layout and page design software for print and digital media. It allows you to: 
 1. Create beautiful graphic designs with typography.
 1. Create and publish books, digital magazines, eBooks, posters, interactive PDFs, and more.
-## How to create a new document
+## Creating a new document
 1. Open Adobe InDesign. 
 1. In the pop-up window click "Dokument."
 
@@ -46,7 +46,7 @@ Adobe InDesign is the industry-leading layout and page design software for print
 |![wstaw](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/wstaw.PNG)| Rectangle Frame (F) |
 |![wstaw2](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/wstaw2.PNG)| Rectangle (M) |
 
-## How to insert text
+## Inserting text
 1. Select the "Type" tool. 
 1. Create a text frame by clicking the left mouse button and drawing a square on the document page.
 1. Once you created the text frame, a blinking cursor will appear. 
@@ -56,7 +56,7 @@ Adobe InDesign is the industry-leading layout and page design software for print
 
 ![typing 1](https://github.com/Bonnie00726/Technical-Writing---practice-/blob/main/typing1.png)
 
-## How to resize a text frame 
+## Resizing a text frame 
 1. Select the "Selection" tool.
 1. Click on the text frame. 
 1. Click and drag any of the small, white squares (handles) that appear in the corners and on the sides. 
